@@ -91,7 +91,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
         let hint = "\(capacity) (\(memory.percent)%)   \(pressure)"
         if hint != lastHint {
             button.toolTip = hint
-            button.setAccessibilityLabel("MemoryBar, " + hint)
+            button.setAccessibilityLabel("RAMWave, " + hint)
             lastHint = hint
         }
     }

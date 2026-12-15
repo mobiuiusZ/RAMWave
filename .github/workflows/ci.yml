@@ -47,7 +47,7 @@ jobs:
         run: ./scripts/verify.sh
       - uses: actions/upload-artifact@v7
         with:
-          name: MemoryBar-universal-ad-hoc
+          name: RAMWave-universal-ad-hoc
           path: |
             dist/*.zip
             dist/*.sha256

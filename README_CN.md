@@ -1,13 +1,13 @@
 <p align="center"><img src="Screenshots/icon.png" width="96" alt=""></p>
-<h1 align="center">MemoryBar</h1>
+<h1 align="center">RAMWave</h1>
 <p align="center">在 Mac 菜单栏查看内存占用、系统压力和最占内存的进程。</p>
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="CHANGELOG.md">更新记录</a></p>
 <p align="center">macOS 13+ · Apple Silicon 与 Intel · Swift 6 · MIT</p>
 
 <p align="center">
-  <a href="https://github.com/mobiusZ-create/MemoryBar/releases/download/v2.0.0/MemoryBar-2.0.0-universal.zip"><img src="Screenshots/download-zh.svg" width="302" alt="下载 macOS 版 · MemoryBar v2.0.0 (ZIP)"></a>
+  <a href="https://github.com/mobiuiusZ/RAMWave/releases/download/v2.1.0/RAMWave-2.1.0-universal.zip"><img src="Screenshots/download-zh.svg" width="302" alt="下载 macOS 版 · RAMWave v2.1.0 (ZIP)"></a>
   <br>
-  ZIP · 2.14 MB · <a href="https://github.com/mobiusZ-create/MemoryBar/releases/tag/v2.0.0">发布说明与校验文件</a>
+  ZIP · 2.00 MB · <a href="https://github.com/mobiuiusZ/RAMWave/releases/tag/v2.1.0">发布说明与校验文件</a>
 </p>
 
 <p align="center">
@@ -23,17 +23,17 @@
 
 ```sh
 ./build-app.sh
-open dist/MemoryBar.app
+open dist/RAMWave.app
 ```
 
-长期使用时，退出应用，将 `dist/MemoryBar.app` 移到「应用程序」后再打开。首次启动会展开面板。点击菜单栏数字或重新打开应用即可查看详情。点击右上角的齿轮进入设置。
+长期使用时，退出应用，将 `dist/RAMWave.app` 移到「应用程序」后再打开。首次启动会展开面板。点击菜单栏数字或重新打开应用即可查看详情。点击右上角的齿轮进入设置。
 
-升级时先退出旧版，替换「应用程序」中的原副本。从已显示过欢迎提示的 1.1 版升级会保留中文、百分比和 5 秒刷新。若以前手动添加过登录项，请检查系统设置中是否存在重复条目。
+**从 MemoryBar 升级**时，请先退出 MemoryBar，将旧版移出「应用程序」，再安装 RAMWave.app。新版沿用原有偏好设置。升级后请检查「登录时启动」，若以前手动添加过登录项，请检查系统设置中是否存在重复条目。
 
 下载发布包时，请阅读对应版本的签名说明。把 ZIP 和同名的 .sha256 文件放在同一目录，先运行下面的命令核验，再解压。本地和 CI 构建默认使用临时签名，macOS 可能拦截未经公证的下载包，也可以检查源码后自行编译。
 
 ```sh
-shasum -a 256 -c MemoryBar-2.0.0-universal.zip.sha256
+shasum -a 256 -c RAMWave-2.1.0-universal.zip.sha256
 ```
 
 ## 日常使用

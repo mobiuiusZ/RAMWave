@@ -1,10 +1,10 @@
 #!/bin/bash
-# Sample one running MemoryBar process. No per-application data is collected.
+# Sample one running RAMWave process. No per-application data is collected.
 set -euo pipefail
 export LC_ALL=C
-pid=${1:-$(pgrep -x MemoryBar || true)}
-if [[ ! "$pid" =~ ^[0-9]+$ ]] || [[ "$(ps -p "$pid" -o comm=)" != */Contents/MacOS/MemoryBar ]]; then
-    echo "Start one copy of MemoryBar, or pass its PID as the only argument." >&2
+pid=${1:-$(pgrep -x RAMWave || true)}
+if [[ ! "$pid" =~ ^[0-9]+$ ]] || [[ "$(ps -p "$pid" -o comm=)" != */Contents/MacOS/RAMWave ]]; then
+    echo "Start one copy of RAMWave, or pass its PID as the only argument." >&2
     exit 1
 fi
 printf 'Measuring PID %s for 60 s. Keep the panel closed.\n' "$pid"

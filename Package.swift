@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "MemoryBar",
+    name: "RAMWave",
     platforms: [.macOS(.v13)],
     targets: [
         .target(name: "MemoryCore"),
-        .executableTarget(name: "MemoryBar", dependencies: ["MemoryCore"]),
+        .executableTarget(name: "RAMWave", dependencies: ["MemoryCore"]),
         .testTarget(name: "MemoryCoreTests", dependencies: ["MemoryCore"])
     ]
 )

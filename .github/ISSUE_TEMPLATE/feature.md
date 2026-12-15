@@ -1,6 +1,6 @@
 ---
 name: Feature request / 功能建议
-about: Describe a workflow MemoryBar could improve / 描述希望改善的使用场景
+about: Describe a workflow RAMWave could improve / 描述希望改善的使用场景
 labels: enhancement
 ---
 

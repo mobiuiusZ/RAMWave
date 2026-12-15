@@ -1,8 +1,8 @@
-# What MemoryBar measures
+# What RAMWave measures
 
 ## Reading the percentage
 
-MemoryBar reads `HOST_VM_INFO64` and the host page size. It converts the following counters to bytes before displaying them. This is a documented estimate. Sampling time, accounting and rounding can differ from Activity Monitor.
+RAMWave reads `HOST_VM_INFO64` and the host page size. It converts the following counters to bytes before displaying them. This is a documented estimate. Sampling time, accounting and rounding can differ from Activity Monitor.
 
 | Label | Computation |
 | --- | --- |
@@ -15,19 +15,21 @@ MemoryBar reads `HOST_VM_INFO64` and the host page size. It converts the followi
 | Free | `free_count` less speculative pages already included in it |
 | Swap used | `vm.swapusage` → `xsu_used`, separate from RAM |
 
-MemoryBar uses binary units (1 GB on screen = 1,024³ bytes). Kernel bookkeeping and counter skew mean the categories may not sum to installed RAM. The chart uses the same unrounded ratio as the bar. It leaves gaps between readings more than 40 seconds apart.
+RAMWave uses binary units (1 GB on screen = 1,024³ bytes). Kernel bookkeeping and counter skew mean the categories may not sum to installed RAM. The chart uses the same unrounded ratio as the bar. It leaves gaps between readings more than 40 seconds apart.
 
 Pressure uses the user-space mask returned by `kern.memorystatus_vm_pressure_level` (1 normal, 2 warning, 4 critical). The kernel interface can vary between systems. An unreadable or unfamiliar value displays “Unavailable”. An unreadable swap counter displays a dash. See [XNU VM counters](https://github.com/apple-oss-distributions/xnu/blob/main/osfmk/mach/vm_statistics.h), [pressure notifications](https://github.com/apple-oss-distributions/xnu/blob/main/doc/vm/memorystatus_notify.md) and [Apple’s Activity Monitor guide](https://support.apple.com/guide/activity-monitor/actmntr1004/mac).
 
-The top list ranks readable processes of the current user by `ri_phys_footprint` from `proc_pid_rusage`. Processes can exit during sampling. Process footprints and system-wide used RAM cover different categories. MemoryBar reads process names for the top results only.
+The top list ranks readable processes of the current user by `ri_phys_footprint` from `proc_pid_rusage`. Processes can exit during sampling. Process footprints and system-wide used RAM cover different categories. RAMWave reads process names for the top results only.
 
 ## Reproduce the idle measurement
 
-Use a release build. Launch once, quit, reopen and keep the panel closed. Use the default labeled percentage, 5-second interval and pressure coloring off. With one MemoryBar instance, run
+The benchmark below was recorded on MemoryBar 2.0.0 before the RAMWave rename.
+
+Use a release build. Launch once, quit, reopen and keep the panel closed. Use the default labeled percentage, 5-second interval and pressure coloring off. With one RAMWave instance, run
 
 ```sh
 ./scripts/measure.sh
-vmmap -summary "$(pgrep -x MemoryBar)" | grep 'Physical footprint'
+vmmap -summary "$(pgrep -x RAMWave)" | grep 'Physical footprint'
 ```
 
 The script reads resident set size (RSS) and cumulative CPU time from `ps` every 5 seconds for 13 samples. It estimates percent of one CPU core over 60 seconds. RSS includes resident shared pages. The footprint is a separate, kernel-accounted measurement. Neither is an energy measurement.

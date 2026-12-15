@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 · RAMWave
+
+MemoryBar is now **RAMWave**. The app, executable, icon, previews and release downloads use the new name. The bundle identifier stays the same to retain preferences. Quit MemoryBar and move its old app bundle out of Applications before installing RAMWave. Check Launch at Login after upgrading.
+
+MemoryBar 正式更名为 **RAMWave**，启用全新 R 波形图标。升级时请退出 MemoryBar，将旧版移出「应用程序」，再安装 RAMWave。原有偏好设置沿用，升级后请检查「登录时启动」。
+
 ## 2.0.0
 
 - New native popover with a five-minute chart, memory breakdown and the current user’s five largest readable processes.

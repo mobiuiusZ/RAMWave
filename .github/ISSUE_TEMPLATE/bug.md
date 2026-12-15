@@ -7,7 +7,7 @@ labels: bug
 **Environment / 使用环境**
 
 - macOS version and chip (Apple Silicon or Intel) / 系统版本与芯片
-- MemoryBar version and source (release or local build) / 版本与来源
+- RAMWave version and source (release or local build) / 版本与来源
 - Display mode and sampling interval / 显示格式与刷新间隔
 
 **Steps to reproduce / 复现步骤**

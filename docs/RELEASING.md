@@ -28,14 +28,14 @@ Create an empty repository under the chosen owner. From the local Git checkout i
 
 ```sh
 git status
-git show --stat v2.0.0
-git remote add origin https://github.com/OWNER/MemoryBar.git
+git show --stat v2.1.0
+git remote add origin https://github.com/OWNER/RAMWave.git
 git push -u origin main
-git push origin v2.0.0
+git push origin v2.1.0
 ```
 
 Suggested description: **Native macOS menu bar monitor for RAM usage, memory pressure and top processes. Swift, no third-party dependencies.**
 
 Suggested topics: `macos`, `swift`, `swiftui`, `appkit`, `menu-bar`, `memory-monitor`, `system-monitor`.
 
-Create the release from tag `v2.0.0` after checking the hosted workflow. For future versions create a new annotated tag matching the plist. Never reuse a checksum after re-signing.
+Create the release from tag `v2.1.0` after checking the hosted workflow. For future versions create a new annotated tag matching the plist. Never reuse a checksum after re-signing.

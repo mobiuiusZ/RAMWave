@@ -2,21 +2,21 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 ./build-app.sh
-app=dist/MemoryBar.app
+app=dist/RAMWave.app
 version=$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")
-archive="MemoryBar-$version-universal.zip"
-stage=$(mktemp -d "${TMPDIR:-/tmp}/MemoryBar-release.XXXXXXXX")
-ditto --norsrc "$app" "$stage/MemoryBar.app"
+archive="RAMWave-$version-universal.zip"
+stage=$(mktemp -d "${TMPDIR:-/tmp}/RAMWave-release.XXXXXXXX")
+ditto --norsrc "$app" "$stage/RAMWave.app"
 cd "$stage"
-codesign --verify --strict MemoryBar.app
-ditto -ck --norsrc --keepParent MemoryBar.app "$archive"
+codesign --verify --strict RAMWave.app
+ditto -ck --norsrc --keepParent RAMWave.app "$archive"
 if [[ -n "${NOTARY_PROFILE:-}" ]]; then
     : "${DEVELOPER_ID_APPLICATION:?Developer ID required for notarization}"
     xcrun notarytool submit "$archive" --keychain-profile "$NOTARY_PROFILE" --wait
-    xcrun stapler staple MemoryBar.app
-    xcrun stapler validate MemoryBar.app
-    spctl --assess --type execute --verbose MemoryBar.app
-    ditto -ck --keepParent --sequesterRsrc MemoryBar.app "stapled.zip"
+    xcrun stapler staple RAMWave.app
+    xcrun stapler validate RAMWave.app
+    spctl --assess --type execute --verbose RAMWave.app
+    ditto -ck --keepParent --sequesterRsrc RAMWave.app "stapled.zip"
     mv stapled.zip "$archive"
 fi
 unzip -tq "$archive"

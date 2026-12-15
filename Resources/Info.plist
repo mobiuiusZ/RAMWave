@@ -7,21 +7,21 @@
     <key>CFBundleLocalizations</key>
     <array><string>en</string><string>zh-Hans</string></array>
     <key>CFBundleExecutable</key>
-    <string>MemoryBar</string>
+    <string>RAMWave</string>
     <key>CFBundleIdentifier</key>
     <string>local.codex.MemoryBar</string>
     <key>CFBundleIconFile</key>
-    <string>MemoryBar.icns</string>
+    <string>RAMWave.icns</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>MemoryBar</string>
+    <string>RAMWave</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>2.0.0</string>
+    <string>2.1.0</string>
     <key>CFBundleVersion</key>
-    <string>3</string>
+    <string>4</string>
     <key>LSMinimumSystemVersion</key>
     <string>13.0</string>
     <key>LSUIElement</key>

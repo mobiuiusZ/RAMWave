@@ -10,10 +10,10 @@ struct Preview {
     @MainActor static func main() throws {
         let app = NSApplication.shared
         app.setActivationPolicy(.prohibited)
-        app.applicationIconImage = NSImage(contentsOfFile: "Resources/MemoryBar.icns")
+        app.applicationIconImage = NSImage(contentsOfFile: "Resources/RAMWave.icns")
         let info = try Data(contentsOf: URL(fileURLWithPath: "Resources/Info.plist"))
         let plist = try PropertyListSerialization.propertyList(from: info, format: nil) as? [String: Any]
-        let suite = "MemoryBar.Preview." + UUID().uuidString
+        let suite = "RAMWave.Preview." + UUID().uuidString
         guard let defaults = UserDefaults(suiteName: suite) else { throw CocoaError(.fileWriteUnknown) }
         defer { defaults.removePersistentDomain(forName: suite) }
         let model = Monitor(defaults: defaults, version: plist?["CFBundleShortVersionString"] as? String)

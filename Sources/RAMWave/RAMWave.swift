@@ -1,7 +1,7 @@
 import AppKit
 
 @main
-enum MemoryBar {
+enum RAMWave {
     @MainActor static func main() {
         let app = NSApplication.shared
         let delegate = AppDelegate()

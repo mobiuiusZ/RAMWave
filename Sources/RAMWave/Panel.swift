@@ -11,7 +11,7 @@ struct Panel: View {
             HStack(spacing: 8) {
                 Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 27, height: 27)
                     .accessibilityHidden(true)
-                Text(settings ? l("Settings", "设置") : "MemoryBar")
+                Text(settings ? l("Settings", "设置") : "RAMWave")
                     .font(.system(size: 15, weight: .semibold))
                 Spacer()
                 Button { monitor.show(settings ? .usage : .settings) } label: {

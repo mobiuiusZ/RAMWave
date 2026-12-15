@@ -1,5 +1,5 @@
 <p align="center"><img src="Screenshots/icon.png" width="96" alt=""></p>
-<h1 align="center">MemoryBar</h1>
+<h1 align="center">RAMWave</h1>
 <p align="center">See what’s using RAM and whether your Mac is under pressure, right in the menu bar.</p>
 <p align="center"><strong>English</strong> · <a href="README_CN.md">简体中文</a> · <a href="CHANGELOG.md">What’s new</a></p>
 <p align="center">
@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mobiusZ-create/MemoryBar/releases/download/v2.0.0/MemoryBar-2.0.0-universal.zip"><img src="Screenshots/download-en.svg" width="302" alt="Download for macOS · MemoryBar v2.0.0 (ZIP)"></a>
+  <a href="https://github.com/mobiuiusZ/RAMWave/releases/download/v2.1.0/RAMWave-2.1.0-universal.zip"><img src="Screenshots/download-en.svg" width="302" alt="Download for macOS · RAMWave v2.1.0 (ZIP)"></a>
   <br>
-  ZIP · 2.14 MB · <a href="https://github.com/mobiusZ-create/MemoryBar/releases/tag/v2.0.0">Release notes &amp; checksum</a>
+  ZIP · 2.00 MB · <a href="https://github.com/mobiuiusZ/RAMWave/releases/tag/v2.1.0">Release notes &amp; checksum</a>
 </p>
 
 <p align="center">
@@ -24,19 +24,21 @@
 
 ## Get started
 
+**Upgrading from MemoryBar?** Quit it, move MemoryBar.app out of Applications, then install RAMWave.app. Both versions share preferences. Check Launch at Login after the upgrade.
+
 Run on **macOS 13 or later**. To build locally, install a Swift 6 toolchain with the macOS SDK (Xcode 16 or newer). In the downloaded source directory run
 
 ```sh
 ./build-app.sh
-open dist/MemoryBar.app
+open dist/RAMWave.app
 ```
 
-For everyday use, quit MemoryBar, move the app to **Applications**, and open that copy. The panel opens on first use. Click the number in the menu bar or reopen the app to see it again. Select the gear for settings. To update, quit and replace the existing copy in the same folder.
+For everyday use, quit RAMWave, move the app to **Applications**, and open that copy. The panel opens on first use. Click the number in the menu bar or reopen the app to see it again. Select the gear for settings. To update, quit and replace the existing copy in the same folder.
 
 For a release ZIP, check the release notes for its signing status and verify it with the matching checksum before extracting it. Local and CI builds use ad hoc signatures by default. macOS may block an unnotarized download. Building from reviewed source is an alternative.
 
 ```sh
-shasum -a 256 -c MemoryBar-2.0.0-universal.zip.sha256
+shasum -a 256 -c RAMWave-2.1.0-universal.zip.sha256
 ```
 
 ## What you can see
