@@ -5,6 +5,12 @@
 <p align="center">macOS 13+ · Apple Silicon 与 Intel · Swift 6 · MIT</p>
 
 <p align="center">
+  <a href="https://github.com/mobiusZ-create/MemoryBar/releases/download/v2.0.0/MemoryBar-2.0.0-universal.zip"><img src="Screenshots/download-zh.svg" width="302" alt="下载 macOS 版 · MemoryBar v2.0.0 (ZIP)"></a>
+  <br>
+  ZIP · 2.14 MB · <a href="https://github.com/mobiusZ-create/MemoryBar/releases/tag/v2.0.0">发布说明与校验文件</a>
+</p>
+
+<p align="center">
 <img src="Screenshots/chinese-dark-usage.png" width="310" alt="深色模式下的内存明细和五分钟趋势">
 &nbsp;
 <img src="Screenshots/chinese-light-processes.png" width="310" alt="浅色模式下的进程排行">

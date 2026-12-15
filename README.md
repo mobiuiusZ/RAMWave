@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mobiusZ-create/MemoryBar/releases/download/v2.0.0/MemoryBar-2.0.0-universal.zip"><img src="Screenshots/download-en.svg" width="302" alt="Download for macOS · MemoryBar v2.0.0 (ZIP)"></a>
+  <br>
+  ZIP · 2.14 MB · <a href="https://github.com/mobiusZ-create/MemoryBar/releases/tag/v2.0.0">Release notes &amp; checksum</a>
+</p>
+
+<p align="center">
 <img src="Screenshots/english-dark-usage.png" width="310" alt="Memory breakdown and a five-minute trend in dark mode">
 &nbsp;
 <img src="Screenshots/english-light-processes.png" width="310" alt="Five largest processes in light mode">
