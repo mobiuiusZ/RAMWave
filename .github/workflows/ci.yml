@@ -1,0 +1,55 @@
+name: Build and test
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Show toolchain
+        run: swift --version
+      - name: Run tests
+        run: swift test
+      - name: Validate app metadata
+        run: plutil -lint Resources/Info.plist
+
+  package:
+    needs: test
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check tag matches version
+        if: github.ref_type == 'tag'
+        run: |
+          version=$(plutil -extract CFBundleShortVersionString raw Resources/Info.plist)
+          test "$GITHUB_REF_NAME" = "v$version"
+      - name: Build local-signature universal archive
+        run: ./scripts/package.sh
+      - name: Verify release archive
+        run: ./scripts/verify.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: MemoryBar-universal-ad-hoc
+          path: |
+            dist/*.zip
+            dist/*.sha256
+          if-no-files-found: error
+          retention-days: 14

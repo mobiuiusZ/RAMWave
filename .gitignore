@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+.local-cache/
+dist/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.env
+*.p12
+*.p8
+*.mobileprovision
+*.dSYM/
+*.xcarchive/
+*.cer
